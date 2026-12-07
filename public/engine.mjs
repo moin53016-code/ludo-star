@@ -1,4 +1,4 @@
-export const COLORS = ['#f05359','#35bd89','#f7be40','#5689f7','#a879ee','#f58a45'];
+export const COLORS = ['#f43e39','#23c565','#f5be19','#158eea','#a36aef','#ff853d'];
 export const COLOR_NAMES = ['Red','Green','Gold','Blue','Violet','Orange'];
 export const MODES = {
  classic:{name:'Classic',desc:'Bring all four tokens home.',target:4,open:6},
